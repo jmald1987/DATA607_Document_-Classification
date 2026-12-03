@@ -1,0 +1,12 @@
+---
+title: "Document Classification"
+author: "Johnny Maldonado"
+format: html
+editor: visual
+---
+
+## Introduction
+
+For this project, I want to explore whether the textual content of a New York Times article can be used to predict its news category. Using previously classified articles obtained through the NYT Archive API, I will examine how vocabulary, word frequency, and patterns in language differ across categories such as Business, Technology, Science, and Sports.
+
+To accomplish this, I plan to use text processing techniques, including tokenization, stop-word removal, and word frequency analysis. The collected data will be divided into training and testing datasets to develop a predictive classification model. By comparing the predicted categories against the original classifications, I hope to determine how accurately articles can be categorized and whether similarities in vocabulary contribute to misclassification.
